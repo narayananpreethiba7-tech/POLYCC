@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karnival POLYCC Mega 2026 - Daftar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>&#127937; Karnival POLYCC Mega 2026</h1>
+    <p>Mahsuri International Exhibition Centre &bull; Organized by JPPKK</p>
+  </header>
+
+  <!-- NAVIGATION MENU -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="detail.html"><Details></Details></a>
+    <a href="register.html" class="active"><Form></Form></a>
+    <a href="#info">Info</a>
+  </nav>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <h2>Borang Pendaftaran Peserta</h2>
+    <p style="margin-bottom:25px; line-height:1.7;">
+      Sila isikan borang pendaftaran di bawah untuk menyertai Karnival POLYCC Mega 2026. 
+      Pastikan semua maklumat adalah tepat dan lengkap.
+    </p>
+
+    <div class="form-container">
+
+      <!-- FORM ELEMENT 1: Text Input - Nama -->
+      <div class="form-group">
+        <label for="nama">Nama Penuh: <span style="color:red;">*</span></label>
+        <input 
+          type="text" 
+          id="nama" 
+          name="nama" 
+          placeholder="Masukkan nama penuh anda" 
+          required />
+      </div>
+
+      <!-- FORM ELEMENT 2: Number Input - Umur (MANDATORY) -->
+      <div class="form-group">
+        <label for="umur">Umur: <span style="color:red;">*</span></label>
+        <input 
+          type="number" 
+          id="umur" 
+          name="umur" 
+          placeholder="Masukkan umur anda (contoh: 20)" 
+          min="1" 
+          max="120" 
+          required />
+      </div>
+
+      <!-- FORM ELEMENT 3: Date Input - Tarikh Lahir -->
+      <div class="form-group">
+        <label for="tarikh_lahir">Tarikh Lahir: <span style="color:red;">*</span></label>
+        <input 
+          type="date" 
+          id="tarikh_lahir" 
+          name="tarikh_lahir" 
+          required />
+      </div>
+
+      <!-- FORM ELEMENT 4: Select Dropdown - Pilih Pertandingan -->
+      <div class="form-group">
+        <label for="pertandingan">Pilih Pertandingan: <span style="color:red;">*</span></label>
+        <select id="pertandingan" name="pertandingan" required>
+          <option value="" disabled selected>-- Pilih pertandingan --</option>
+          <option value="drone">Drone Competition</option>
+          <option value="robotik">AI Robotics Competition</option>
+          <option value="code">Code Design Competition</option>
+          <option value="masak">Cooking Competition</option>
+          <option value="3dart">3D Sketch / 3D Art Competition</option>
+        </select>
+      </div>
+
+      <!-- FORM ELEMENT 5: Radio Button - Jantina -->
+      <div class="form-group">
+        <label>Jantina: <span style="color:red;">*</span></label>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="jantina" value="lelaki" required /> Lelaki
+          </label>
+          <label>
+            <input type="radio" name="jantina" value="perempuan" /> Perempuan
+          </label>
+        </div>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="form-group">
+        <button type="submit" class="btn-submit">&#9993; Hantar Pendaftaran</button>
+      </div>
+
+      <p style="font-size:12px; color:#888; text-align:center; margin-top:10px;">
+        <span style="color:red;">*</span> Medan bertanda wajib diisi.
+      </p>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Karnival POLYCC Mega 2026 | Webiture Enterprise | DFK20013 Web Design Technology</p>
+  </footer>
+
+</body>
+</html>
